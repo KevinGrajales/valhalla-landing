@@ -560,6 +560,158 @@ h6 {
 }
 
 
+/* TESTIMONIALS SECTION */
+
+.testimonials {
+    padding: 5rem 8%;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    margin:10%;
+    margin-top: 2rem;
+}
+
+/* Encabezado */
+
+.testimonials-header {
+    margin-bottom: 2.5rem;
+}
+
+.section-label {
+    color: var(--color-accent);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.testimonials-header h2 {
+    font-size: 2rem;
+    margin: 0;
+    color: var(--color-accent);
+}
+
+/* Carrusel */
+
+.testimonial-carousel {
+    width: 100%;
+    overflow-x: auto;
+
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+
+    scrollbar-width: none;
+}
+
+.testimonial-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.testimonial-track {
+    display: flex;
+    gap: 1.5rem;
+}
+
+/* Tarjetas */
+
+.testimonial-card {
+    flex: 0 0 38%;
+    min-width: 280px;
+
+    padding: 1.5rem;
+
+    background-color: var(--color-surface);
+    border-radius: 1rem;
+
+    scroll-snap-align: start;
+}
+
+.testimonial-card.featured {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+/* Información del cliente */
+
+.testimonial-user {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    margin-bottom: 1.5rem;
+}
+
+.testimonial-avatar {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+
+    font-weight: 700;
+}
+
+.featured .testimonial-avatar {
+    background-color: var(--color-bg);
+    color: var(--color-accent);
+}
+
+.testimonial-user h3 {
+    font-size: 1rem;
+    margin: 0;
+}
+
+.testimonial-user span {
+    font-size: 0.8rem;
+    color: var(--color-muted);
+}
+
+.featured .testimonial-user span {
+    color: #354323;
+}
+
+/* Opiniones */
+
+.testimonial-card > p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--color-muted);
+}
+
+.testimonial-card.featured > p {
+    color: var(--color-on-accent);
+}
+
+/* Indicadores */
+
+.testimonial-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+
+    margin-top: 2rem;
+}
+
+.testimonial-indicators a {
+    width: 11px;
+    height: 11px;
+
+    border-radius: 50%;
+
+    background-color: var(--color-muted);
+
+    transition: background-color 0.3s;
+}
+
+.testimonial-indicators a:hover {
+    background-color: var(--color-accent);
+}
+
+
+
+
 
 /* FOOTER */
 
@@ -637,4 +789,16 @@ h6 {
 
     .faq-newsletter form {
         flex-direction: column;
+    }
+
+    .testimonials {
+        padding: 3rem 1.5rem;
+    }
+
+    .testimonial-card {
+        flex: 0 0 85%;
+    }
+
+    .testimonials-header h2 {
+        font-size: 1.6rem;
     }
