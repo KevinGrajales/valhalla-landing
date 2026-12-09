@@ -1,0 +1,315 @@
+/* IDENTIDAD VISUAL DE VALHALLA */
+
+:root {
+
+    /* Colores */
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+    --color-accent: #D6F99A;
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+    --color-on-accent: #0D121C;
+    --color-error: #FF6B6B;
+
+    /* Tipografías */
+    --fuente-titulos: 'Inter', sans-serif;
+    --fuente-texto: 'Inter', sans-serif;
+
+    /* Espaciados */
+    --espacio-xs: 0.5rem;
+    --espacio-sm: 1rem;
+    --espacio-md: 1.5rem;
+    --espacio-lg: 2rem;
+    --espacio-xl: 3rem;
+}
+
+
+/* CONFIGURACIÓN GENERAL */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    font-family: var(--fuente-texto);
+
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ENCABEZADOS */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+}
+
+.text-accent {
+    color: var(--color-accent);
+}
+
+.text-white {
+    color: var(--color-text);
+}
+
+
+/* HEADER */
+
+.header {
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: var(--espacio-md) 8%;
+
+    background-color: var(--color-bg);
+    color: var(--color-text);
+
+}
+
+
+/* MARCA */
+
+.marca .brand-name {
+
+    font-size: 1.2rem;
+    font-weight: 700;
+
+    margin: 0;
+
+    color: var(--color-accent);
+
+}
+
+
+/* NAVEGACIÓN */
+
+#menu {
+
+    display: flex;
+    align-items: center;
+
+    gap: var(--espacio-lg);
+
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+#menu a {
+
+    text-decoration: none;
+
+    color: var(--color-muted);
+
+    font-size: 0.85rem;
+    font-weight: 500;
+
+    transition: color 0.3s ease;
+
+}
+
+#menu a:hover,
+#menu a.active {
+
+    color: var(--color-accent);
+
+}
+
+
+/* HERO */
+
+.hero {
+
+    min-height: 80vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: var(--espacio-xl) 10%;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 25%,
+            rgba(214, 249, 154, 0.08),
+            transparent 45%
+        ),
+        var(--color-bg);
+
+}
+
+
+/* CONTENIDO DEL HERO */
+
+.text-hero {
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    max-width: 850px;
+
+}
+
+
+/* TÍTULO HERO */
+
+.text-hero h1 {
+
+    font-size: clamp(2rem, 4vw, 3.5rem);
+
+    line-height: 1.15;
+
+    margin-bottom: var(--espacio-md);
+
+    color: var(--color-text);
+
+}
+
+
+/* DESCRIPCIÓN HERO */
+
+.text-hero p {
+
+    max-width: 650px;
+
+    color: var(--color-muted);
+
+    line-height: 1.7;
+
+    font-size: 0.95rem;
+
+    margin-bottom: var(--espacio-lg);
+
+}
+
+
+/* FORMULARIO HERO */
+
+.text-hero form {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--espacio-xs);
+
+    padding: 5px;
+
+    border: 1px solid var(--color-muted);
+
+    border-radius: 50px;
+
+    width: 100%;
+    max-width: 420px;
+
+}
+
+
+/* INPUT */
+
+.text-hero input {
+
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 0.8rem 1rem;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: var(--color-text);
+
+}
+
+.text-hero input::placeholder {
+
+    color: var(--color-muted);
+
+}
+
+
+/* BOTÓN */
+
+.text-hero button {
+
+    padding: 0.8rem 1.4rem;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background-color: var(--color-accent);
+
+    color: var(--color-on-accent);
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+
+}
+
+.text-hero button:hover {
+
+    transform: scale(1.05);
+
+}
+
+
+
+
+/* FOOTER */
+
+.page-footer {
+
+    background-color: var(--color-footer);
+
+    padding: var(--espacio-lg);
+
+    text-align: center;
+
+    color: var(--color-muted);
+
+}
