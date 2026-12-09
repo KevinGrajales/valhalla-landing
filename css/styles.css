@@ -297,6 +297,103 @@ h6 {
 
 }
 
+              /* SECCIÓN NOSOTROS */
+
+.about {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: var(--espacio-xl);
+
+    padding: 5rem 10%;
+
+    background-color: var(--color-bg);
+
+}
+
+
+/* CONTENIDO */
+
+.about-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: var(--espacio-md);
+
+}
+
+
+.about-content h2 {
+
+    font-size: 2rem;
+
+    color: var(--color-text);
+
+    margin: 0;
+
+}
+
+.about-content h5 {
+
+    font-size: 1rem;
+
+    color: var(--color-accent);
+
+    margin: 0;
+
+}
+
+
+.about-content p {
+
+    color: var(--color-muted);
+
+    line-height: 1.7;
+
+    margin: 0;
+
+}
+
+
+.about-content a {
+
+    color: var(--color-accent);
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+}
+
+
+.about-content a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* IMAGEN */
+
+.about-image img {
+
+    width: 100%;
+
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+}
 
 
 
@@ -311,5 +408,33 @@ h6 {
     text-align: center;
 
     color: var(--color-muted);
+
+}
+
+
+
+/* MEDIA QUERIES PARA DISEÑO RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .about {
+
+        grid-template-columns: 1fr;
+
+        padding: var(--espacio-xl) var(--espacio-md);
+
+    }
+
+    .about-content h2 {
+
+        font-size: 1.7rem;
+
+    }
+
+    .about-image img {
+
+        height: 250px;
+
+    }
 
 }
